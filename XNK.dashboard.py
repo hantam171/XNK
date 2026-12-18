@@ -60,16 +60,16 @@ MACRO_DATA = {
 
 # Bảng dữ liệu ngành (Kết hợp Bảng mục 3.4.3, Biểu đồ 1 & Biểu đồ 2)
 SECTOR_DF = pd.DataFrame([
-    {"Nganh": "Điện tử, máy tính và linh kiện", "XK_US_11T": 61.84, "DVA_share": 0.32, "FVA_share": 0.68, "XK_2026E": 78.5, "FDI_2026E": 75.5, "Dom_2026E": 3.0, "US_share": 34},
-    {"Nganh": "Các ngành khác (túi xách, nhựa, nông sản...)", "XK_US_11T": 37.86, "DVA_share": 0.55, "FVA_share": 0.45, "XK_2026E": 107.0, "FDI_2026E": 52.6, "Dom_2026E": 54.4, "US_share": 22},
-    {"Nganh": "Điện thoại và linh kiện", "XK_US_11T": 10.73, "DVA_share": 0.35, "FVA_share": 0.65, "XK_2026E": 62.0, "FDI_2026E": 60.8, "Dom_2026E": 1.2, "US_share": 24},
-    {"Nganh": "Máy móc, thiết bị và phụ tùng", "XK_US_11T": 29.69, "DVA_share": 0.38, "FVA_share": 0.62, "XK_2026E": 51.0, "FDI_2026E": 46.5, "Dom_2026E": 4.5, "US_share": 39},
-    {"Nganh": "Dệt may", "XK_US_11T": 16.77, "DVA_share": 0.48, "FVA_share": 0.52, "XK_2026E": 41.2, "FDI_2026E": 25.5, "Dom_2026E": 15.7, "US_share": 43},
-    {"Nganh": "Giày dép các loại", "XK_US_11T": 8.65, "DVA_share": 0.50, "FVA_share": 0.50, "XK_2026E": 26.8, "FDI_2026E": 21.5, "Dom_2026E": 5.3, "US_share": 38},
-    {"Nganh": "Gỗ và sản phẩm gỗ", "XK_US_11T": 8.46, "DVA_share": 0.68, "FVA_share": 0.32, "XK_2026E": 17.5, "FDI_2026E": 8.4, "Dom_2026E": 9.1, "US_share": 55},
-    {"Nganh": "Sắt thép các loại", "XK_US_11T": 1.07, "DVA_share": 0.42, "FVA_share": 0.58, "XK_2026E": 14.8, "FDI_2026E": 8.1, "Dom_2026E": 6.7, "US_share": 18},
-    {"Nganh": "Dây điện và dây cáp điện", "XK_US_11T": 2.17, "DVA_share": 0.40, "FVA_share": 0.60, "XK_2026E": 12.6, "FDI_2026E": 9.8, "Dom_2026E": 2.8, "US_share": 32},
-    {"Nganh": "Thủy sản", "XK_US_11T": 1.79, "DVA_share": 0.78, "FVA_share": 0.22, "XK_2026E": 11.2, "FDI_2026E": 1.4, "Dom_2026E": 9.8, "US_share": 20},
+    {"Nganh": "Điện tử, máy tính và linh kiện", "XK_US_11T": 61.84, "DVA_share": 0.32, "FVA_share": 0.68, "XK_2026": 78.5, "FDI_2026": 75.5, "Dom_2026": 3.0, "US_share": 34},
+    {"Nganh": "Các ngành khác (túi xách, nhựa, nông sản...)", "XK_US_11T": 37.86, "DVA_share": 0.55, "FVA_share": 0.45, "XK_2026": 107.0, "FDI_2026": 52.6, "Dom_2026": 54.4, "US_share": 22},
+    {"Nganh": "Điện thoại và linh kiện", "XK_US_11T": 10.73, "DVA_share": 0.35, "FVA_share": 0.65, "XK_2026": 62.0, "FDI_2026": 60.8, "Dom_2026": 1.2, "US_share": 24},
+    {"Nganh": "Máy móc, thiết bị và phụ tùng", "XK_US_11T": 29.69, "DVA_share": 0.38, "FVA_share": 0.62, "XK_2026": 51.0, "FDI_2026": 46.5, "Dom_2026": 4.5, "US_share": 39},
+    {"Nganh": "Dệt may", "XK_US_11T": 16.77, "DVA_share": 0.48, "FVA_share": 0.52, "XK_2026": 41.2, "FDI_2026": 25.5, "Dom_2026": 15.7, "US_share": 43},
+    {"Nganh": "Giày dép các loại", "XK_US_11T": 8.65, "DVA_share": 0.50, "FVA_share": 0.50, "XK_2026": 26.8, "FDI_2026": 21.5, "Dom_2026": 5.3, "US_share": 38},
+    {"Nganh": "Gỗ và sản phẩm gỗ", "XK_US_11T": 8.46, "DVA_share": 0.68, "FVA_share": 0.32, "XK_2026": 17.5, "FDI_2026": 8.4, "Dom_2026": 9.1, "US_share": 55},
+    {"Nganh": "Sắt thép các loại", "XK_US_11T": 1.07, "DVA_share": 0.42, "FVA_share": 0.58, "XK_2026": 14.8, "FDI_2026": 8.1, "Dom_2026": 6.7, "US_share": 18},
+    {"Nganh": "Dây điện và dây cáp điện", "XK_US_11T": 2.17, "DVA_share": 0.40, "FVA_share": 0.60, "XK_2026": 12.6, "FDI_2026": 9.8, "Dom_2026": 2.8, "US_share": 32},
+    {"Nganh": "Thủy sản", "XK_US_11T": 1.79, "DVA_share": 0.78, "FVA_share": 0.22, "XK_2026": 11.2, "FDI_2026": 1.4, "Dom_2026": 9.8, "US_share": 20},
 ])
 
 # Bảng kết quả hồi quy ARDL(1,1) (Mục 5.3)
@@ -269,7 +269,7 @@ with tab1:
 
     st.markdown("---")
 
-    # Hàng 2: Biểu đồ 1 trong báo cáo (Cơ cấu XK 2026E theo khu vực & Tỷ trọng thị trường Mỹ)
+    # Hàng 2: Biểu đồ 1 trong báo cáo (Cơ cấu XK 2026 theo khu vực & Tỷ trọng thị trường Mỹ)
     order_chart1 = [
         "Điện tử, máy tính và linh kiện",
         "Các ngành khác (túi xách, nhựa, nông sản...)",
@@ -289,19 +289,19 @@ with tab1:
     with col1:
         fig_fdi = go.Figure()
         fig_fdi.add_trace(go.Bar(
-            y=df_c1_plot["Nganh"], x=df_c1_plot["FDI_2026E"],
+            y=df_c1_plot["Nganh"], x=df_c1_plot["FDI_2026"],
             name="Khu vực FDI (Tỷ USD)", orientation="h", marker_color="#1b365d"
         ))
         fig_fdi.add_trace(go.Bar(
-            y=df_c1_plot["Nganh"], x=df_c1_plot["Dom_2026E"],
+            y=df_c1_plot["Nganh"], x=df_c1_plot["Dom_2026"],
             name="Doanh nghiệp Trong nước (Tỷ USD)", orientation="h", marker_color="#7cb9e8",
-            text=[f" {tot:.1f}B (Mỹ: {us}%)" for tot, us in zip(df_c1_plot["XK_2026E"], df_c1_plot["US_share"])],
+            text=[f" {tot:.1f}B (Mỹ: {us}%)" for tot, us in zip(df_c1_plot["XK_2026"], df_c1_plot["US_share"])],
             textposition="outside",
         ))
         fig_fdi.update_layout(
             barmode="stack",
-            title=dict(text="4. Biểu đồ 1: Cơ cấu Xuất khẩu 2026E theo Khu vực & Tỷ trọng Mỹ", font=dict(size=14)),
-            xaxis_title="Kim ngạch Xuất khẩu 2026E (Tỷ USD)",
+            title=dict(text="4. Biểu đồ 1: Cơ cấu Xuất khẩu theo Khu vực", font=dict(size=14)),
+            xaxis_title="Kim ngạch Xuất khẩu 2026 (Tỷ USD)",
             xaxis_range=[0, 102],
             height=520,
             legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),

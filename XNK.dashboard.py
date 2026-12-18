@@ -32,11 +32,6 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
-import os
-import sys
-if __name__ == "__main__" and not os.environ.get("STREAMLIT_RUNNING"):
-    os.environ["STREAMLIT_RUNNING"] = "1"
-    os.execvp(sys.executable, [sys.executable, "-m", "streamlit", "run", __file__])
 st.set_page_config(
     page_title="Dashboard DVA/FVA & Tỷ giá USD/VND",
     layout="wide",
